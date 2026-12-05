@@ -5,6 +5,7 @@ import numpy as np
 import pandas as pd
 from sklearn.ensemble import RandomForestRegressor
 from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
+from functools import lru_cache
 
 from config import settings
 from src.data_loader import load_observations
@@ -48,9 +49,9 @@ def train_and_evaluate_forecaster(obs_df: pd.DataFrame) -> Dict[str, Any]:
 
     # 2. Main Model: Random Forest Regressor
     rf = RandomForestRegressor(
-        n_estimators=120,
-        max_depth=16,
-        min_samples_leaf=4,
+        n_estimators=60,
+        max_depth=12,
+        min_samples_leaf=8,
         random_state=42,
         n_jobs=-1,
     )
@@ -116,7 +117,7 @@ def train_and_evaluate_forecaster(obs_df: pd.DataFrame) -> Dict[str, Any]:
 
     return metrics
 
-
+@lru_cache(maxsize=1)
 def load_forecaster_artifact() -> Dict[str, Any]:
     if not MODEL_ARTIFACT_PATH.exists():
         raise FileNotFoundError(

@@ -43,8 +43,12 @@ def get_cached_origins() -> pd.DataFrame:
     return load_origins()
 
 
-@st.cache_data(show_spinner="Scanning for market anomalies...")
+@st.cache_data(show_spinner="Loading market alerts...")
 def get_cached_alerts() -> pd.DataFrame:
+    from config import settings
+    precomputed = settings.DATA_RAW_DIR / "precomputed_alerts.csv"
+    if precomputed.exists():
+        return pd.read_csv(precomputed, parse_dates=["observation_date"])
     obs = get_cached_observations()
     return detect_anomalies(obs)
 

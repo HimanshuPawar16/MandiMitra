@@ -4,62 +4,62 @@
   "train_rows": 137108,
   "test_rows": 34559,
   "random_forest": {
-    "mae": 195.77,
-    "rmse": 315.77,
-    "r2": 0.9867
+    "mae": 196.56,
+    "rmse": 316.97,
+    "r2": 0.9866
   },
   "moving_average_baseline": {
     "mae": 211.85,
     "rmse": 341.99,
     "r2": 0.9844
   },
-  "mae_improvement_rs": 16.08,
+  "mae_improvement_rs": 15.29,
   "per_commodity_mae": {
-    "Banana": 91.59,
-    "Cotton": 223.02,
-    "Gram / Chana": 279.03,
-    "Grapes": 456.45,
-    "Maize": 74.15,
-    "Onion": 168.54,
-    "Pomegranate": 556.11,
-    "Potato": 69.95,
-    "Soybean": 151.72,
-    "Tomato": 177.71,
-    "Tur / Arhar": 287.38,
-    "Wheat": 77.49
+    "Banana": 92.63,
+    "Cotton": 223.67,
+    "Gram / Chana": 277.33,
+    "Grapes": 461.64,
+    "Maize": 74.83,
+    "Onion": 169.52,
+    "Pomegranate": 558.24,
+    "Potato": 71.07,
+    "Soybean": 152.25,
+    "Tomato": 179.3,
+    "Tur / Arhar": 287.63,
+    "Wheat": 77.86
   },
   "top_features": [
     {
       "feature": "rolling_avg_7d",
-      "importance": 0.9851
+      "importance": 0.9881
     },
     {
       "feature": "lag_1_price",
-      "importance": 0.008
+      "importance": 0.0083
     },
     {
       "feature": "arrival_ratio_30d",
-      "importance": 0.001
+      "importance": 0.0007
     },
     {
       "feature": "lag_3_price",
-      "importance": 0.0006
+      "importance": 0.0003
     },
     {
       "feature": "rolling_std_7d",
-      "importance": 0.0006
+      "importance": 0.0003
+    },
+    {
+      "feature": "weekday",
+      "importance": 0.0003
     },
     {
       "feature": "lag_7_price",
-      "importance": 0.0005
+      "importance": 0.0002
     },
     {
-      "feature": "price_change_1d",
-      "importance": 0.0005
-    },
-    {
-      "feature": "price_change_7d",
-      "importance": 0.0005
+      "feature": "rolling_avg_30d",
+      "importance": 0.0002
     }
   ]
 }

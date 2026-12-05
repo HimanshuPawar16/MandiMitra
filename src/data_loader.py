@@ -46,11 +46,46 @@ def load_routes() -> pd.DataFrame:
 
 def load_observations(enriched: bool = True, use_noisy: bool = False) -> pd.DataFrame:
     path = settings.NOISY_OBSERVATIONS_FILE if use_noisy else settings.OBSERVATIONS_FILE
-    df = pd.read_csv(path, parse_dates=["observation_date"])
+    if not use_noisy:
+        usecols = [
+            "observation_date",
+            "market_id",
+            "commodity_id",
+            "variety",
+            "quality_grade",
+            "arrivals_quantity",
+            "arrivals_unit",
+            "arrivals_quintals",
+            "min_price_rs_per_quintal",
+            "modal_price_rs_per_quintal",
+            "max_price_rs_per_quintal",
+            "traded_quantity",
+        ]
+        dtypes = {
+            "market_id": "category",
+            "commodity_id": "category",
+            "variety": "category",
+            "quality_grade": "category",
+            "arrivals_unit": "category",
+            "arrivals_quantity": "float32",
+            "arrivals_quintals": "float32",
+            "min_price_rs_per_quintal": "float32",
+            "modal_price_rs_per_quintal": "float32",
+            "max_price_rs_per_quintal": "float32",
+            "traded_quantity": "float32",
+        }
+        df = pd.read_csv(path, usecols=usecols, dtype=dtypes, parse_dates=["observation_date"])
+    else:
+        df = pd.read_csv(path, parse_dates=["observation_date"])
+
     if not enriched:
         return df
 
     markets = load_markets()[["market_id", "market_name", "district", "region_cluster", "market_type"]]
     commodities = load_commodities()[["commodity_id", "commodity_name", "category", "perishability", "is_msp_applicable"]]
     df = df.merge(markets, on="market_id", how="left").merge(commodities, on="commodity_id", how="left")
+
+    for col in ["market_id", "market_name", "district", "region_cluster", "market_type", "commodity_id", "commodity_name", "category", "perishability"]:
+        df[col] = df[col].astype("category")
+
     return df.sort_values(["observation_date", "market_id", "commodity_id", "variety"]).reset_index(drop=True)
