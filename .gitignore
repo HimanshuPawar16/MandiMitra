@@ -6,3 +6,5 @@ data/processed/
 .DS_Store
 data/noisy/
 *.zip
+.streamlit/secrets.toml
+.streamlit/secrets.toml
