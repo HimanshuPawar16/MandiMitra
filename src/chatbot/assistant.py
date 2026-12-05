@@ -215,3 +215,99 @@ def answer_question(
         ),
         "calculation": "",
     }
+
+
+import os
+from typing import Generator
+
+
+def _build_live_data_context(
+    question: str,
+    obs_df: pd.DataFrame,
+    routes_df: pd.DataFrame,
+    msp_df: pd.DataFrame,
+    alerts_df: pd.DataFrame,
+) -> str:
+    """Compute verified local numbers from MandiMitra datasets to ground the LLM."""
+    base = answer_question(question, obs_df, routes_df, msp_df, alerts_df)
+    latest_date = obs_df["observation_date"].max().strftime("%Y-%m-%d")
+
+    # Compact snapshot of latest average modal prices across all 12 commodities
+    latest_rows = (
+        obs_df.sort_values("observation_date")
+        .groupby("commodity_name", observed=True)["modal_price_rs_per_quintal"]
+        .last()
+        .round(0)
+        .to_dict()
+    )
+    price_snapshot = ", ".join([f"{k}: ₹{int(v)}/q" for k, v in latest_rows.items()])
+
+    return (
+        f"Latest dataset date: {latest_date}\n"
+        f"Maharashtra latest commodity modal price snapshot: {price_snapshot}\n"
+        f"Exact computed answer from MandiMitra Python engine:\n{base['answer']}\n"
+        f"Calculation basis: {base['calculation']}"
+    )
+
+
+def stream_ai_answer(
+    question: str,
+    obs_df: pd.DataFrame,
+    routes_df: pd.DataFrame,
+    msp_df: pd.DataFrame,
+    alerts_df: pd.DataFrame,
+    api_key: Optional[str] = None,
+    chat_history: Optional[list] = None,
+    model_name: str = "gemini-3.8-flash",
+) -> Generator[str, None, None]:
+    """
+    Stream a real-time, data-grounded AI response using google-genai.
+    Automatically falls back to the local Pandas engine if no key or API error occurs.
+    """
+    key = api_key or os.getenv("GEMINI_API_KEY")
+    if not key:
+        fallback = answer_question(question, obs_df, routes_df, msp_df, alerts_df)
+        yield fallback["answer"]
+        return
+
+    try:
+        from google import genai
+        from google.genai import types
+
+        context_block = _build_live_data_context(question, obs_df, routes_df, msp_df, alerts_df)
+        history_text = ""
+        if chat_history:
+            recent = chat_history[-4:]
+            history_text = "\n".join([f"User: {h['question']}\nAssistant: {h['answer']}" for h in recent])
+
+        system_instruction = (
+            "You are MandiMitra AI, an Indian agricultural market decision assistant for Maharashtra APMCs. "
+            "Always base every price, arrival, forecast, MSP, and net-realization number STRICTLY on the "
+            "verified data context provided below—never invent or guess prices. "
+            "Keep answers concise, practical, farmer-friendly, and formatted with ₹/quintal. "
+            "If the user asks in Hindi or Marathi, reply in that language. "
+            "Remind users when appropriate that prices are estimates/synthetic benchmarks, not guaranteed auction rates."
+        )
+
+        prompt = (
+            f"--- VERIFIED MANDIMITRA LIVE DATA ---\n{context_block}\n\n"
+            f"--- RECENT CONVERSATION ---\n{history_text}\n\n"
+            f"--- USER QUESTION ---\n{question}"
+        )
+
+        client = genai.Client(api_key=key)
+        response_stream = client.models.generate_content_stream(
+            model=model_name,
+            contents=prompt,
+            config=types.GenerateContentConfig(
+                system_instruction=system_instruction,
+                temperature=0.3,
+            ),
+        )
+        for chunk in response_stream:
+            if chunk.text:
+                yield chunk.text
+
+    except Exception as exc:
+        fallback = answer_question(question, obs_df, routes_df, msp_df, alerts_df)
+        yield f"{fallback['answer']}\n\n*(Switched to offline calculation engine: {type(exc).__name__})*"
