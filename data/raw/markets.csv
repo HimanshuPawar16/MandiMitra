@@ -1,0 +1,16 @@
+market_id,market_name,state,district,taluka,region_cluster,latitude,longitude,market_type,operating_days,is_active
+MKT_MH_01,Lasalgaon APMC,Maharashtra,Nashik,Niphad,North_MH,20.1436,74.2392,Primary_Assembly,Mon-Sat,True
+MKT_MH_02,Pimpalgaon Baswant APMC,Maharashtra,Nashik,Niphad,North_MH,20.1683,73.9877,Primary_Assembly,Mon-Sat,True
+MKT_MH_03,Nashik APMC (Panchavati),Maharashtra,Nashik,Nashik,North_MH,20.0059,73.7897,Secondary_Regional,Mon-Sat,True
+MKT_MH_04,Pune APMC (Gultekdi),Maharashtra,Pune,Pune City,Western_MH,18.4875,73.8686,Major_Terminal,Mon-Sat,True
+MKT_MH_05,Mumbai APMC (Vashi),Maharashtra,Thane,Thane,Konkan_Metro,19.076,73.005,Major_Terminal,Mon-Sat,True
+MKT_MH_06,Ahilyanagar APMC,Maharashtra,Ahilyanagar,Nagar,Western_MH,19.0948,74.748,Secondary_Regional,Mon-Sat,True
+MKT_MH_07,Solapur APMC,Maharashtra,Solapur,Solapur North,Western_MH,17.6599,75.9064,Secondary_Regional,Mon-Sat,True
+MKT_MH_08,Sangli APMC,Maharashtra,Sangli,Miraj,Western_MH,16.8524,74.5815,Secondary_Regional,Mon-Sat,True
+MKT_MH_09,Kolhapur APMC (Shahu Market Yard),Maharashtra,Kolhapur,Karveer,Western_MH,16.705,74.2433,Secondary_Regional,Mon-Sat,True
+MKT_MH_10,Jalgaon APMC,Maharashtra,Jalgaon,Jalgaon,North_MH,21.0077,75.5626,Primary_Assembly,Mon-Sat,True
+MKT_MH_11,Chhatrapati Sambhajinagar APMC,Maharashtra,Chhatrapati Sambhajinagar,Chhatrapati Sambhajinagar,Marathwada,19.9011,75.3525,Secondary_Regional,Mon-Sat,True
+MKT_MH_12,Latur APMC,Maharashtra,Latur,Latur,Marathwada,18.4088,76.5604,Primary_Assembly,Mon-Sat,True
+MKT_MH_13,Akola APMC,Maharashtra,Akola,Akola,Vidarbha,20.7002,77.0082,Primary_Assembly,Mon-Sat,True
+MKT_MH_14,Amravati APMC,Maharashtra,Amravati,Amravati,Vidarbha,20.932,77.7523,Secondary_Regional,Mon-Sat,True
+MKT_MH_15,Nagpur APMC (Kalamna),Maharashtra,Nagpur,Nagpur Urban,Vidarbha,21.1702,79.1528,Major_Terminal,Mon-Sat,True

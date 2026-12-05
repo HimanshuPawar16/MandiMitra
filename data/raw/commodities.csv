@@ -1,0 +1,13 @@
+commodity_id,commodity_name,category,crop_season,perishability,shelf_life_days,standard_unit,is_msp_applicable
+COM_01,Onion,Vegetable,Multi-Season,Medium,120,Quintal,False
+COM_02,Tomato,Vegetable,Multi-Season,High,7,Quintal,False
+COM_03,Potato,Vegetable,Rabi,Medium,150,Quintal,False
+COM_04,Soybean,Oilseed,Kharif,Low,365,Quintal,True
+COM_05,Cotton,Fibre,Kharif,Low,365,Quintal,True
+COM_06,Tur / Arhar,Pulse,Kharif,Low,365,Quintal,True
+COM_07,Gram / Chana,Pulse,Rabi,Low,365,Quintal,True
+COM_08,Wheat,Cereal,Rabi,Low,365,Quintal,True
+COM_09,Maize,Cereal,Multi-Season,Low,300,Quintal,True
+COM_10,Pomegranate,Fruit,Multi-Season,Medium-High,21,Quintal,False
+COM_11,Banana,Fruit,Perennial/Year-Round,High,10,Quintal,False
+COM_12,Grapes,Fruit,Rabi,High,14,Quintal,False

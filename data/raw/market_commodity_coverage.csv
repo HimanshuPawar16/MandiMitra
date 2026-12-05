@@ -1,0 +1,263 @@
+coverage_id,market_id,commodity_id,variety,availability_start_month,availability_end_month,primary_harvest_season,is_regularly_traded
+COV_0001,MKT_MH_01,COM_01,Red (Kharif),10,3,Kharif,True
+COV_0002,MKT_MH_01,COM_01,Summer (Unhal),3,11,Rabi,True
+COV_0003,MKT_MH_01,COM_01,Pole,11,2,Kharif,False
+COV_0004,MKT_MH_01,COM_02,Hybrid,1,12,Multi-Season,True
+COV_0005,MKT_MH_01,COM_02,Local (Desi),7,3,Kharif,True
+COV_0006,MKT_MH_01,COM_04,Yellow,10,7,Kharif,True
+COV_0007,MKT_MH_01,COM_04,Local,10,5,Kharif,False
+COV_0008,MKT_MH_01,COM_07,Desi / Local,2,12,Rabi,True
+COV_0009,MKT_MH_01,COM_07,Kabuli,3,10,Rabi,False
+COV_0010,MKT_MH_01,COM_08,Lokwan,1,12,Rabi,True
+COV_0011,MKT_MH_01,COM_08,Sharbati / Sihor,3,11,Rabi,True
+COV_0012,MKT_MH_01,COM_09,Yellow,1,12,Kharif,True
+COV_0013,MKT_MH_01,COM_09,Local,10,5,Kharif,False
+COV_0014,MKT_MH_01,COM_10,Bhagwa,1,12,Bahar,True
+COV_0015,MKT_MH_01,COM_10,Ganesh,7,2,Bahar,False
+COV_0016,MKT_MH_01,COM_12,Thompson Seedless,1,5,Rabi,True
+COV_0017,MKT_MH_01,COM_12,Sonaka,1,4,Rabi,True
+COV_0018,MKT_MH_02,COM_01,Red (Kharif),10,3,Kharif,True
+COV_0019,MKT_MH_02,COM_01,Summer (Unhal),3,11,Rabi,True
+COV_0020,MKT_MH_02,COM_01,Pole,11,2,Kharif,False
+COV_0021,MKT_MH_02,COM_02,Hybrid,1,12,Multi-Season,True
+COV_0022,MKT_MH_02,COM_02,Local (Desi),7,3,Kharif,True
+COV_0023,MKT_MH_02,COM_04,Yellow,10,7,Kharif,True
+COV_0024,MKT_MH_02,COM_04,Local,10,5,Kharif,False
+COV_0025,MKT_MH_02,COM_08,Lokwan,1,12,Rabi,True
+COV_0026,MKT_MH_02,COM_08,Sharbati / Sihor,3,11,Rabi,True
+COV_0027,MKT_MH_02,COM_09,Yellow,1,12,Kharif,True
+COV_0028,MKT_MH_02,COM_09,Local,10,5,Kharif,False
+COV_0029,MKT_MH_02,COM_10,Bhagwa,1,12,Bahar,True
+COV_0030,MKT_MH_02,COM_10,Ganesh,7,2,Bahar,False
+COV_0031,MKT_MH_02,COM_12,Thompson Seedless,1,5,Rabi,True
+COV_0032,MKT_MH_02,COM_12,Sonaka,1,4,Rabi,True
+COV_0033,MKT_MH_03,COM_01,Red (Kharif),10,3,Kharif,True
+COV_0034,MKT_MH_03,COM_01,Summer (Unhal),3,11,Rabi,True
+COV_0035,MKT_MH_03,COM_01,Pole,11,2,Kharif,False
+COV_0036,MKT_MH_03,COM_02,Hybrid,1,12,Multi-Season,True
+COV_0037,MKT_MH_03,COM_02,Local (Desi),7,3,Kharif,True
+COV_0038,MKT_MH_03,COM_03,Talegaon / Local,1,12,Rabi,True
+COV_0039,MKT_MH_03,COM_03,Jyoti,2,11,Rabi,True
+COV_0040,MKT_MH_03,COM_08,Lokwan,1,12,Rabi,True
+COV_0041,MKT_MH_03,COM_08,Sharbati / Sihor,3,11,Rabi,True
+COV_0042,MKT_MH_03,COM_09,Yellow,1,12,Kharif,True
+COV_0043,MKT_MH_03,COM_09,Local,10,5,Kharif,False
+COV_0044,MKT_MH_03,COM_10,Bhagwa,1,12,Bahar,True
+COV_0045,MKT_MH_03,COM_10,Ganesh,7,2,Bahar,False
+COV_0046,MKT_MH_03,COM_11,Grand Naine (G9),1,12,Year-Round,True
+COV_0047,MKT_MH_03,COM_11,Robusta,8,4,Year-Round,False
+COV_0048,MKT_MH_03,COM_12,Thompson Seedless,1,5,Rabi,True
+COV_0049,MKT_MH_03,COM_12,Sonaka,1,4,Rabi,True
+COV_0050,MKT_MH_04,COM_01,Red (Kharif),10,3,Kharif,True
+COV_0051,MKT_MH_04,COM_01,Summer (Unhal),3,11,Rabi,True
+COV_0052,MKT_MH_04,COM_01,Pole,11,2,Kharif,False
+COV_0053,MKT_MH_04,COM_02,Hybrid,1,12,Multi-Season,True
+COV_0054,MKT_MH_04,COM_02,Local (Desi),7,3,Kharif,True
+COV_0055,MKT_MH_04,COM_03,Talegaon / Local,1,12,Rabi,True
+COV_0056,MKT_MH_04,COM_03,Jyoti,2,11,Rabi,True
+COV_0057,MKT_MH_04,COM_04,Yellow,10,7,Kharif,True
+COV_0058,MKT_MH_04,COM_04,Local,10,5,Kharif,False
+COV_0059,MKT_MH_04,COM_06,Red (Lal),12,9,Kharif,True
+COV_0060,MKT_MH_04,COM_06,White,1,8,Kharif,False
+COV_0061,MKT_MH_04,COM_07,Desi / Local,2,12,Rabi,True
+COV_0062,MKT_MH_04,COM_07,Kabuli,3,10,Rabi,False
+COV_0063,MKT_MH_04,COM_08,Lokwan,1,12,Rabi,True
+COV_0064,MKT_MH_04,COM_08,Sharbati / Sihor,3,11,Rabi,True
+COV_0065,MKT_MH_04,COM_09,Yellow,1,12,Kharif,True
+COV_0066,MKT_MH_04,COM_09,Local,10,5,Kharif,False
+COV_0067,MKT_MH_04,COM_10,Bhagwa,1,12,Bahar,True
+COV_0068,MKT_MH_04,COM_10,Ganesh,7,2,Bahar,False
+COV_0069,MKT_MH_04,COM_11,Grand Naine (G9),1,12,Year-Round,True
+COV_0070,MKT_MH_04,COM_11,Robusta,8,4,Year-Round,False
+COV_0071,MKT_MH_04,COM_12,Thompson Seedless,1,5,Rabi,True
+COV_0072,MKT_MH_04,COM_12,Sonaka,1,4,Rabi,True
+COV_0073,MKT_MH_05,COM_01,Red (Kharif),10,3,Kharif,True
+COV_0074,MKT_MH_05,COM_01,Summer (Unhal),3,11,Rabi,True
+COV_0075,MKT_MH_05,COM_01,Pole,11,2,Kharif,False
+COV_0076,MKT_MH_05,COM_02,Hybrid,1,12,Multi-Season,True
+COV_0077,MKT_MH_05,COM_02,Local (Desi),7,3,Kharif,True
+COV_0078,MKT_MH_05,COM_03,Talegaon / Local,1,12,Rabi,True
+COV_0079,MKT_MH_05,COM_03,Jyoti,2,11,Rabi,True
+COV_0080,MKT_MH_05,COM_06,Red (Lal),12,9,Kharif,True
+COV_0081,MKT_MH_05,COM_06,White,1,8,Kharif,False
+COV_0082,MKT_MH_05,COM_07,Desi / Local,2,12,Rabi,True
+COV_0083,MKT_MH_05,COM_07,Kabuli,3,10,Rabi,False
+COV_0084,MKT_MH_05,COM_08,Lokwan,1,12,Rabi,True
+COV_0085,MKT_MH_05,COM_08,Sharbati / Sihor,3,11,Rabi,True
+COV_0086,MKT_MH_05,COM_09,Yellow,1,12,Kharif,True
+COV_0087,MKT_MH_05,COM_09,Local,10,5,Kharif,False
+COV_0088,MKT_MH_05,COM_10,Bhagwa,1,12,Bahar,True
+COV_0089,MKT_MH_05,COM_10,Ganesh,7,2,Bahar,False
+COV_0090,MKT_MH_05,COM_11,Grand Naine (G9),1,12,Year-Round,True
+COV_0091,MKT_MH_05,COM_11,Robusta,8,4,Year-Round,False
+COV_0092,MKT_MH_05,COM_12,Thompson Seedless,1,5,Rabi,True
+COV_0093,MKT_MH_05,COM_12,Sonaka,1,4,Rabi,True
+COV_0094,MKT_MH_06,COM_01,Red (Kharif),10,3,Kharif,True
+COV_0095,MKT_MH_06,COM_01,Summer (Unhal),3,11,Rabi,True
+COV_0096,MKT_MH_06,COM_01,Pole,11,2,Kharif,False
+COV_0097,MKT_MH_06,COM_02,Hybrid,1,12,Multi-Season,True
+COV_0098,MKT_MH_06,COM_02,Local (Desi),7,3,Kharif,True
+COV_0099,MKT_MH_06,COM_04,Yellow,10,7,Kharif,True
+COV_0100,MKT_MH_06,COM_04,Local,10,5,Kharif,False
+COV_0101,MKT_MH_06,COM_05,H-4 / Medium Staple,10,4,Kharif,True
+COV_0102,MKT_MH_06,COM_05,Bunny / Long Staple,11,4,Kharif,True
+COV_0103,MKT_MH_06,COM_06,Red (Lal),12,9,Kharif,True
+COV_0104,MKT_MH_06,COM_06,White,1,8,Kharif,False
+COV_0105,MKT_MH_06,COM_07,Desi / Local,2,12,Rabi,True
+COV_0106,MKT_MH_06,COM_07,Kabuli,3,10,Rabi,False
+COV_0107,MKT_MH_06,COM_08,Lokwan,1,12,Rabi,True
+COV_0108,MKT_MH_06,COM_08,Sharbati / Sihor,3,11,Rabi,True
+COV_0109,MKT_MH_06,COM_09,Yellow,1,12,Kharif,True
+COV_0110,MKT_MH_06,COM_09,Local,10,5,Kharif,False
+COV_0111,MKT_MH_06,COM_10,Bhagwa,1,12,Bahar,True
+COV_0112,MKT_MH_06,COM_10,Ganesh,7,2,Bahar,False
+COV_0113,MKT_MH_07,COM_01,Red (Kharif),10,3,Kharif,True
+COV_0114,MKT_MH_07,COM_01,Summer (Unhal),3,11,Rabi,True
+COV_0115,MKT_MH_07,COM_02,Hybrid,1,12,Multi-Season,True
+COV_0116,MKT_MH_07,COM_02,Local (Desi),7,3,Kharif,True
+COV_0117,MKT_MH_07,COM_06,Red (Lal),12,9,Kharif,True
+COV_0118,MKT_MH_07,COM_06,White,1,8,Kharif,False
+COV_0119,MKT_MH_07,COM_07,Desi / Local,2,12,Rabi,True
+COV_0120,MKT_MH_07,COM_07,Kabuli,3,10,Rabi,False
+COV_0121,MKT_MH_07,COM_08,Lokwan,1,12,Rabi,True
+COV_0122,MKT_MH_07,COM_08,Sharbati / Sihor,3,11,Rabi,True
+COV_0123,MKT_MH_07,COM_09,Yellow,1,12,Kharif,True
+COV_0124,MKT_MH_07,COM_09,Local,10,5,Kharif,False
+COV_0125,MKT_MH_07,COM_10,Bhagwa,1,12,Bahar,True
+COV_0126,MKT_MH_07,COM_10,Ganesh,7,2,Bahar,False
+COV_0127,MKT_MH_07,COM_11,Grand Naine (G9),1,12,Year-Round,True
+COV_0128,MKT_MH_07,COM_11,Robusta,8,4,Year-Round,False
+COV_0129,MKT_MH_07,COM_12,Thompson Seedless,1,5,Rabi,True
+COV_0130,MKT_MH_07,COM_12,Sonaka,1,4,Rabi,True
+COV_0131,MKT_MH_08,COM_01,Red (Kharif),10,3,Kharif,True
+COV_0132,MKT_MH_08,COM_01,Summer (Unhal),3,11,Rabi,True
+COV_0133,MKT_MH_08,COM_02,Hybrid,1,12,Multi-Season,True
+COV_0134,MKT_MH_08,COM_02,Local (Desi),7,3,Kharif,True
+COV_0135,MKT_MH_08,COM_03,Talegaon / Local,1,12,Rabi,True
+COV_0136,MKT_MH_08,COM_03,Jyoti,2,11,Rabi,True
+COV_0137,MKT_MH_08,COM_04,Yellow,10,7,Kharif,True
+COV_0138,MKT_MH_08,COM_04,Local,10,5,Kharif,False
+COV_0139,MKT_MH_08,COM_07,Desi / Local,2,12,Rabi,True
+COV_0140,MKT_MH_08,COM_07,Kabuli,3,10,Rabi,False
+COV_0141,MKT_MH_08,COM_08,Lokwan,1,12,Rabi,True
+COV_0142,MKT_MH_08,COM_08,Sharbati / Sihor,3,11,Rabi,True
+COV_0143,MKT_MH_08,COM_09,Yellow,1,12,Kharif,True
+COV_0144,MKT_MH_08,COM_09,Local,10,5,Kharif,False
+COV_0145,MKT_MH_08,COM_10,Bhagwa,1,12,Bahar,True
+COV_0146,MKT_MH_08,COM_10,Ganesh,7,2,Bahar,False
+COV_0147,MKT_MH_08,COM_12,Thompson Seedless,1,5,Rabi,True
+COV_0148,MKT_MH_08,COM_12,Sonaka,1,4,Rabi,True
+COV_0149,MKT_MH_09,COM_01,Red (Kharif),10,3,Kharif,True
+COV_0150,MKT_MH_09,COM_01,Summer (Unhal),3,11,Rabi,True
+COV_0151,MKT_MH_09,COM_02,Hybrid,1,12,Multi-Season,True
+COV_0152,MKT_MH_09,COM_02,Local (Desi),7,3,Kharif,True
+COV_0153,MKT_MH_09,COM_03,Talegaon / Local,1,12,Rabi,True
+COV_0154,MKT_MH_09,COM_03,Jyoti,2,11,Rabi,True
+COV_0155,MKT_MH_09,COM_04,Yellow,10,7,Kharif,True
+COV_0156,MKT_MH_09,COM_04,Local,10,5,Kharif,False
+COV_0157,MKT_MH_09,COM_08,Lokwan,1,12,Rabi,True
+COV_0158,MKT_MH_09,COM_08,Sharbati / Sihor,3,11,Rabi,True
+COV_0159,MKT_MH_09,COM_09,Yellow,1,12,Kharif,True
+COV_0160,MKT_MH_09,COM_09,Local,10,5,Kharif,False
+COV_0161,MKT_MH_09,COM_11,Grand Naine (G9),1,12,Year-Round,True
+COV_0162,MKT_MH_09,COM_11,Robusta,8,4,Year-Round,False
+COV_0163,MKT_MH_10,COM_01,Red (Kharif),10,3,Kharif,True
+COV_0164,MKT_MH_10,COM_01,Summer (Unhal),3,11,Rabi,True
+COV_0165,MKT_MH_10,COM_02,Hybrid,1,12,Multi-Season,True
+COV_0166,MKT_MH_10,COM_02,Local (Desi),7,3,Kharif,True
+COV_0167,MKT_MH_10,COM_04,Yellow,10,7,Kharif,True
+COV_0168,MKT_MH_10,COM_04,Local,10,5,Kharif,False
+COV_0169,MKT_MH_10,COM_05,H-4 / Medium Staple,10,4,Kharif,True
+COV_0170,MKT_MH_10,COM_05,Bunny / Long Staple,11,4,Kharif,True
+COV_0171,MKT_MH_10,COM_06,Red (Lal),12,9,Kharif,True
+COV_0172,MKT_MH_10,COM_06,White,1,8,Kharif,False
+COV_0173,MKT_MH_10,COM_07,Desi / Local,2,12,Rabi,True
+COV_0174,MKT_MH_10,COM_07,Kabuli,3,10,Rabi,False
+COV_0175,MKT_MH_10,COM_08,Lokwan,1,12,Rabi,True
+COV_0176,MKT_MH_10,COM_08,Sharbati / Sihor,3,11,Rabi,True
+COV_0177,MKT_MH_10,COM_09,Yellow,1,12,Kharif,True
+COV_0178,MKT_MH_10,COM_09,Local,10,5,Kharif,False
+COV_0179,MKT_MH_10,COM_11,Grand Naine (G9),1,12,Year-Round,True
+COV_0180,MKT_MH_10,COM_11,Robusta,8,4,Year-Round,False
+COV_0181,MKT_MH_11,COM_01,Red (Kharif),10,3,Kharif,True
+COV_0182,MKT_MH_11,COM_01,Summer (Unhal),3,11,Rabi,True
+COV_0183,MKT_MH_11,COM_02,Hybrid,1,12,Multi-Season,True
+COV_0184,MKT_MH_11,COM_02,Local (Desi),7,3,Kharif,True
+COV_0185,MKT_MH_11,COM_04,Yellow,10,7,Kharif,True
+COV_0186,MKT_MH_11,COM_04,Local,10,5,Kharif,False
+COV_0187,MKT_MH_11,COM_05,H-4 / Medium Staple,10,4,Kharif,True
+COV_0188,MKT_MH_11,COM_05,Bunny / Long Staple,11,4,Kharif,True
+COV_0189,MKT_MH_11,COM_06,Red (Lal),12,9,Kharif,True
+COV_0190,MKT_MH_11,COM_06,White,1,8,Kharif,False
+COV_0191,MKT_MH_11,COM_07,Desi / Local,2,12,Rabi,True
+COV_0192,MKT_MH_11,COM_07,Kabuli,3,10,Rabi,False
+COV_0193,MKT_MH_11,COM_08,Lokwan,1,12,Rabi,True
+COV_0194,MKT_MH_11,COM_08,Sharbati / Sihor,3,11,Rabi,True
+COV_0195,MKT_MH_11,COM_09,Yellow,1,12,Kharif,True
+COV_0196,MKT_MH_11,COM_09,Local,10,5,Kharif,False
+COV_0197,MKT_MH_11,COM_10,Bhagwa,1,12,Bahar,True
+COV_0198,MKT_MH_11,COM_10,Ganesh,7,2,Bahar,False
+COV_0199,MKT_MH_12,COM_04,Yellow,10,7,Kharif,True
+COV_0200,MKT_MH_12,COM_04,Local,10,5,Kharif,False
+COV_0201,MKT_MH_12,COM_05,H-4 / Medium Staple,10,4,Kharif,True
+COV_0202,MKT_MH_12,COM_05,Bunny / Long Staple,11,4,Kharif,True
+COV_0203,MKT_MH_12,COM_06,Red (Lal),12,9,Kharif,True
+COV_0204,MKT_MH_12,COM_06,White,1,8,Kharif,False
+COV_0205,MKT_MH_12,COM_07,Desi / Local,2,12,Rabi,True
+COV_0206,MKT_MH_12,COM_07,Kabuli,3,10,Rabi,False
+COV_0207,MKT_MH_12,COM_08,Lokwan,1,12,Rabi,True
+COV_0208,MKT_MH_12,COM_08,Sharbati / Sihor,3,11,Rabi,True
+COV_0209,MKT_MH_12,COM_09,Yellow,1,12,Kharif,True
+COV_0210,MKT_MH_12,COM_09,Local,10,5,Kharif,False
+COV_0211,MKT_MH_12,COM_01,Red (Kharif),10,3,Kharif,True
+COV_0212,MKT_MH_12,COM_01,Summer (Unhal),3,11,Rabi,True
+COV_0213,MKT_MH_13,COM_04,Yellow,10,7,Kharif,True
+COV_0214,MKT_MH_13,COM_04,Local,10,5,Kharif,False
+COV_0215,MKT_MH_13,COM_05,H-4 / Medium Staple,10,4,Kharif,True
+COV_0216,MKT_MH_13,COM_05,Bunny / Long Staple,11,4,Kharif,True
+COV_0217,MKT_MH_13,COM_06,Red (Lal),12,9,Kharif,True
+COV_0218,MKT_MH_13,COM_06,White,1,8,Kharif,False
+COV_0219,MKT_MH_13,COM_07,Desi / Local,2,12,Rabi,True
+COV_0220,MKT_MH_13,COM_07,Kabuli,3,10,Rabi,False
+COV_0221,MKT_MH_13,COM_08,Lokwan,1,12,Rabi,True
+COV_0222,MKT_MH_13,COM_08,Sharbati / Sihor,3,11,Rabi,True
+COV_0223,MKT_MH_13,COM_09,Yellow,1,12,Kharif,True
+COV_0224,MKT_MH_13,COM_09,Local,10,5,Kharif,False
+COV_0225,MKT_MH_14,COM_01,Red (Kharif),10,3,Kharif,True
+COV_0226,MKT_MH_14,COM_01,Summer (Unhal),3,11,Rabi,True
+COV_0227,MKT_MH_14,COM_02,Hybrid,1,12,Multi-Season,True
+COV_0228,MKT_MH_14,COM_02,Local (Desi),7,3,Kharif,True
+COV_0229,MKT_MH_14,COM_04,Yellow,10,7,Kharif,True
+COV_0230,MKT_MH_14,COM_04,Local,10,5,Kharif,False
+COV_0231,MKT_MH_14,COM_05,H-4 / Medium Staple,10,4,Kharif,True
+COV_0232,MKT_MH_14,COM_05,Bunny / Long Staple,11,4,Kharif,True
+COV_0233,MKT_MH_14,COM_06,Red (Lal),12,9,Kharif,True
+COV_0234,MKT_MH_14,COM_06,White,1,8,Kharif,False
+COV_0235,MKT_MH_14,COM_07,Desi / Local,2,12,Rabi,True
+COV_0236,MKT_MH_14,COM_07,Kabuli,3,10,Rabi,False
+COV_0237,MKT_MH_14,COM_08,Lokwan,1,12,Rabi,True
+COV_0238,MKT_MH_14,COM_08,Sharbati / Sihor,3,11,Rabi,True
+COV_0239,MKT_MH_14,COM_09,Yellow,1,12,Kharif,True
+COV_0240,MKT_MH_14,COM_09,Local,10,5,Kharif,False
+COV_0241,MKT_MH_15,COM_01,Red (Kharif),10,3,Kharif,True
+COV_0242,MKT_MH_15,COM_01,Summer (Unhal),3,11,Rabi,True
+COV_0243,MKT_MH_15,COM_02,Hybrid,1,12,Multi-Season,True
+COV_0244,MKT_MH_15,COM_02,Local (Desi),7,3,Kharif,True
+COV_0245,MKT_MH_15,COM_03,Talegaon / Local,1,12,Rabi,True
+COV_0246,MKT_MH_15,COM_03,Jyoti,2,11,Rabi,True
+COV_0247,MKT_MH_15,COM_04,Yellow,10,7,Kharif,True
+COV_0248,MKT_MH_15,COM_04,Local,10,5,Kharif,False
+COV_0249,MKT_MH_15,COM_05,H-4 / Medium Staple,10,4,Kharif,True
+COV_0250,MKT_MH_15,COM_05,Bunny / Long Staple,11,4,Kharif,True
+COV_0251,MKT_MH_15,COM_06,Red (Lal),12,9,Kharif,True
+COV_0252,MKT_MH_15,COM_06,White,1,8,Kharif,False
+COV_0253,MKT_MH_15,COM_07,Desi / Local,2,12,Rabi,True
+COV_0254,MKT_MH_15,COM_07,Kabuli,3,10,Rabi,False
+COV_0255,MKT_MH_15,COM_08,Lokwan,1,12,Rabi,True
+COV_0256,MKT_MH_15,COM_08,Sharbati / Sihor,3,11,Rabi,True
+COV_0257,MKT_MH_15,COM_09,Yellow,1,12,Kharif,True
+COV_0258,MKT_MH_15,COM_09,Local,10,5,Kharif,False
+COV_0259,MKT_MH_15,COM_10,Bhagwa,1,12,Bahar,True
+COV_0260,MKT_MH_15,COM_10,Ganesh,7,2,Bahar,False
+COV_0261,MKT_MH_15,COM_11,Grand Naine (G9),1,12,Year-Round,True
+COV_0262,MKT_MH_15,COM_11,Robusta,8,4,Year-Round,False

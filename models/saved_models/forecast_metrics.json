@@ -1,0 +1,65 @@
+{
+  "train_period": "2021-01-08 to 2024-12-31",
+  "test_period": "2025-01-01 to 2025-12-30",
+  "train_rows": 137108,
+  "test_rows": 34559,
+  "random_forest": {
+    "mae": 195.77,
+    "rmse": 315.77,
+    "r2": 0.9867
+  },
+  "moving_average_baseline": {
+    "mae": 211.85,
+    "rmse": 341.99,
+    "r2": 0.9844
+  },
+  "mae_improvement_rs": 16.08,
+  "per_commodity_mae": {
+    "Banana": 91.59,
+    "Cotton": 223.02,
+    "Gram / Chana": 279.03,
+    "Grapes": 456.45,
+    "Maize": 74.15,
+    "Onion": 168.54,
+    "Pomegranate": 556.11,
+    "Potato": 69.95,
+    "Soybean": 151.72,
+    "Tomato": 177.71,
+    "Tur / Arhar": 287.38,
+    "Wheat": 77.49
+  },
+  "top_features": [
+    {
+      "feature": "rolling_avg_7d",
+      "importance": 0.9851
+    },
+    {
+      "feature": "lag_1_price",
+      "importance": 0.008
+    },
+    {
+      "feature": "arrival_ratio_30d",
+      "importance": 0.001
+    },
+    {
+      "feature": "lag_3_price",
+      "importance": 0.0006
+    },
+    {
+      "feature": "rolling_std_7d",
+      "importance": 0.0006
+    },
+    {
+      "feature": "lag_7_price",
+      "importance": 0.0005
+    },
+    {
+      "feature": "price_change_1d",
+      "importance": 0.0005
+    },
+    {
+      "feature": "price_change_7d",
+      "importance": 0.0005
+    }
+  ]
+}

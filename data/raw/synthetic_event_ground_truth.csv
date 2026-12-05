@@ -1,0 +1,197 @@
+event_id,event_date,market_id,commodity_id,variety,event_type,expected_effect,severity,injected_value,baseline_value
+EVT_0077,2021-02-13,MKT_MH_06,COM_07,Desi / Local,PRICE_SPIKE,Sharp upward modal price surge due to supply crunch / weather shock,Extreme,8285.5,4654.78
+EVT_0051,2021-02-25,MKT_MH_04,COM_11,Robusta,ABNORMAL_SPREAD,Unusually wide min-max auction price spread across lots,Extreme,1435.1,329.67
+EVT_0039,2021-03-06,MKT_MH_04,COM_04,Local,ARRIVAL_DROP,Severe drop in daily arrivals from transport or rainfall disruption,High,139.69,873.09
+EVT_0072,2021-03-08,MKT_MH_06,COM_05,H-4 / Medium Staple,ARRIVAL_DROP,Severe drop in daily arrivals from transport or rainfall disruption,High,257.15,1607.19
+EVT_0097,2021-03-18,MKT_MH_08,COM_08,Lokwan,PRICE_SPIKE,Sharp upward modal price surge due to supply crunch / weather shock,High,3126.42,2017.04
+EVT_0006,2021-03-19,MKT_MH_01,COM_02,Local (Desi),ARRIVAL_SURGE,Unusually high daily arrivals flooding the mandi yard,High,9314.47,2451.18
+EVT_0052,2021-03-25,MKT_MH_04,COM_12,Thompson Seedless,ARRIVAL_SURGE,Unusually high daily arrivals flooding the mandi yard,Extreme,8242.08,1648.42
+EVT_0091,2021-03-26,MKT_MH_07,COM_11,Robusta,ABNORMAL_SPREAD,Unusually wide min-max auction price spread across lots,High,1214.55,206.06
+EVT_0189,2021-03-26,MKT_MH_15,COM_06,Red (Lal),ARRIVAL_SURGE,Unusually high daily arrivals flooding the mandi yard,High,9536.8,2509.68
+EVT_0074,2021-03-30,MKT_MH_06,COM_06,Red (Lal),PRICE_SPIKE,Sharp upward modal price surge due to supply crunch / weather shock,Extreme,12751.75,7163.91
+EVT_0154,2021-04-03,MKT_MH_12,COM_09,Yellow,ARRIVAL_DROP,Severe drop in daily arrivals from transport or rainfall disruption,High,224.77,1404.79
+EVT_0043,2021-04-08,MKT_MH_04,COM_09,Yellow,ABNORMAL_SPREAD,Unusually wide min-max auction price spread across lots,High,1658.01,168.05
+EVT_0035,2021-04-09,MKT_MH_04,COM_03,Talegaon / Local,PRICE_SPIKE,Sharp upward modal price surge due to supply crunch / weather shock,Extreme,2819.52,1584.0
+EVT_0099,2021-05-05,MKT_MH_08,COM_09,Local,PRICE_CRASH,Abrupt modal price drop due to distress selling or market glut,Medium,991.51,1458.1
+EVT_0169,2021-05-22,MKT_MH_13,COM_08,Sharbati / Sihor,PRICE_SPIKE,Sharp upward modal price surge due to supply crunch / weather shock,Medium,2885.19,2090.72
+EVT_0029,2021-05-25,MKT_MH_03,COM_11,Grand Naine (G9),ARRIVAL_SURGE,Unusually high daily arrivals flooding the mandi yard,Medium,2350.65,839.52
+EVT_0191,2021-05-31,MKT_MH_15,COM_08,Sharbati / Sihor,PRICE_SPIKE,Sharp upward modal price surge due to supply crunch / weather shock,Extreme,4246.06,2385.43
+EVT_0042,2021-06-03,MKT_MH_04,COM_07,Kabuli,PRICE_SPIKE,Sharp upward modal price surge due to supply crunch / weather shock,High,9841.26,6349.2
+EVT_0151,2021-06-03,MKT_MH_12,COM_06,White,ABNORMAL_SPREAD,Unusually wide min-max auction price spread across lots,High,6843.04,607.66
+EVT_0105,2021-06-08,MKT_MH_09,COM_01,Summer (Unhal),ABNORMAL_SPREAD,Unusually wide min-max auction price spread across lots,High,1733.41,397.52
+EVT_0112,2021-06-15,MKT_MH_09,COM_08,Lokwan,ARRIVAL_DROP,Severe drop in daily arrivals from transport or rainfall disruption,Medium,585.94,2092.64
+EVT_0190,2021-06-16,MKT_MH_15,COM_08,Lokwan,ARRIVAL_DROP,Severe drop in daily arrivals from transport or rainfall disruption,Medium,1497.87,5349.52
+EVT_0155,2021-06-17,MKT_MH_12,COM_09,Yellow,ARRIVAL_DROP,Severe drop in daily arrivals from transport or rainfall disruption,Extreme,69.17,864.63
+EVT_0060,2021-06-23,MKT_MH_05,COM_10,Bhagwa,ARRIVAL_DROP,Severe drop in daily arrivals from transport or rainfall disruption,Medium,143.05,510.91
+EVT_0152,2021-06-23,MKT_MH_12,COM_07,Kabuli,ARRIVAL_SURGE,Unusually high daily arrivals flooding the mandi yard,Medium,2300.54,821.62
+EVT_0056,2021-07-06,MKT_MH_05,COM_03,Talegaon / Local,ARRIVAL_DROP,Severe drop in daily arrivals from transport or rainfall disruption,High,224.43,1402.69
+EVT_0008,2021-07-09,MKT_MH_01,COM_02,Local (Desi),PRICE_SPIKE,Sharp upward modal price surge due to supply crunch / weather shock,Medium,2209.52,1601.11
+EVT_0010,2021-07-13,MKT_MH_01,COM_07,Kabuli,PRICE_CRASH,Abrupt modal price drop due to distress selling or market glut,High,2900.6,5179.64
+EVT_0170,2021-07-13,MKT_MH_13,COM_08,Sharbati / Sihor,ABNORMAL_SPREAD,Unusually wide min-max auction price spread across lots,Medium,1906.71,217.62
+EVT_0177,2021-07-31,MKT_MH_14,COM_07,Desi / Local,PRICE_CRASH,Abrupt modal price drop due to distress selling or market glut,Extreme,2025.83,4501.85
+EVT_0142,2021-08-06,MKT_MH_11,COM_06,White,ABNORMAL_SPREAD,Unusually wide min-max auction price spread across lots,High,6089.9,514.95
+EVT_0092,2021-08-07,MKT_MH_07,COM_11,Robusta,ARRIVAL_DROP,Severe drop in daily arrivals from transport or rainfall disruption,High,65.04,406.51
+EVT_0117,2021-08-16,MKT_MH_09,COM_11,Robusta,ARRIVAL_DROP,Severe drop in daily arrivals from transport or rainfall disruption,High,47.63,297.69
+EVT_0127,2021-08-18,MKT_MH_10,COM_07,Desi / Local,ABNORMAL_SPREAD,Unusually wide min-max auction price spread across lots,High,4095.9,346.83
+EVT_0050,2021-09-07,MKT_MH_04,COM_11,Robusta,ARRIVAL_DROP,Severe drop in daily arrivals from transport or rainfall disruption,Extreme,29.76,371.94
+EVT_0196,2021-09-13,MKT_MH_15,COM_11,Robusta,PRICE_SPIKE,Sharp upward modal price surge due to supply crunch / weather shock,Extreme,3319.53,1864.9
+EVT_0046,2021-10-07,MKT_MH_04,COM_10,Ganesh,PRICE_SPIKE,Sharp upward modal price surge due to supply crunch / weather shock,Extreme,12031.99,6759.55
+EVT_0159,2021-10-12,MKT_MH_12,COM_01,Red (Kharif),PRICE_SPIKE,Sharp upward modal price surge due to supply crunch / weather shock,High,3601.38,2323.47
+EVT_0182,2021-10-26,MKT_MH_14,COM_09,Local,PRICE_SPIKE,Sharp upward modal price surge due to supply crunch / weather shock,Medium,2540.52,1840.95
+EVT_0057,2021-11-11,MKT_MH_05,COM_07,Desi / Local,PRICE_SPIKE,Sharp upward modal price surge due to supply crunch / weather shock,Medium,7359.33,5332.84
+EVT_0156,2021-11-11,MKT_MH_12,COM_09,Yellow,PRICE_CRASH,Abrupt modal price drop due to distress selling or market glut,High,1138.72,2033.42
+EVT_0132,2021-11-24,MKT_MH_10,COM_11,Robusta,PRICE_SPIKE,Sharp upward modal price surge due to supply crunch / weather shock,Medium,2333.54,1690.97
+EVT_0094,2021-12-01,MKT_MH_08,COM_01,Red (Kharif),ARRIVAL_SURGE,Unusually high daily arrivals flooding the mandi yard,Medium,3965.9,1416.39
+EVT_0101,2021-12-11,MKT_MH_08,COM_10,Bhagwa,ARRIVAL_SURGE,Unusually high daily arrivals flooding the mandi yard,Medium,2161.98,772.14
+EVT_0044,2021-12-14,MKT_MH_04,COM_10,Ganesh,PRICE_SPIKE,Sharp upward modal price surge due to supply crunch / weather shock,Medium,9386.74,6801.99
+EVT_0005,2021-12-23,MKT_MH_01,COM_02,Hybrid,ABNORMAL_SPREAD,Unusually wide min-max auction price spread across lots,High,987.29,298.82
+EVT_0158,2021-12-24,MKT_MH_12,COM_01,Red (Kharif),PRICE_SPIKE,Sharp upward modal price surge due to supply crunch / weather shock,Medium,2978.75,2158.51
+EVT_0174,2021-12-27,MKT_MH_14,COM_05,Bunny / Long Staple,ARRIVAL_SURGE,Unusually high daily arrivals flooding the mandi yard,Extreme,9004.96,1800.99
+EVT_0049,2021-12-28,MKT_MH_04,COM_11,Grand Naine (G9),ABNORMAL_SPREAD,Unusually wide min-max auction price spread across lots,High,1866.18,287.03
+EVT_0111,2022-01-03,MKT_MH_09,COM_08,Lokwan,PRICE_CRASH,Abrupt modal price drop due to distress selling or market glut,High,1141.21,2037.88
+EVT_0013,2022-01-08,MKT_MH_01,COM_12,Sonaka,ABNORMAL_SPREAD,Unusually wide min-max auction price spread across lots,High,6488.35,2411.58
+EVT_0054,2022-02-01,MKT_MH_04,COM_12,Sonaka,ARRIVAL_DROP,Severe drop in daily arrivals from transport or rainfall disruption,High,123.92,774.49
+EVT_0034,2022-02-11,MKT_MH_04,COM_01,Red (Kharif),ABNORMAL_SPREAD,Unusually wide min-max auction price spread across lots,Medium,1487.52,349.28
+EVT_0123,2022-02-15,MKT_MH_10,COM_04,Local,PRICE_CRASH,Abrupt modal price drop due to distress selling or market glut,High,2659.68,4749.43
+EVT_0017,2022-02-25,MKT_MH_02,COM_02,Local (Desi),PRICE_CRASH,Abrupt modal price drop due to distress selling or market glut,Medium,613.2,901.77
+EVT_0120,2022-03-01,MKT_MH_10,COM_02,Hybrid,PRICE_CRASH,Abrupt modal price drop due to distress selling or market glut,Medium,676.3,994.56
+EVT_0146,2022-03-28,MKT_MH_11,COM_08,Lokwan,ARRIVAL_DROP,Severe drop in daily arrivals from transport or rainfall disruption,High,490.73,3067.09
+EVT_0144,2022-03-31,MKT_MH_11,COM_07,Desi / Local,PRICE_CRASH,Abrupt modal price drop due to distress selling or market glut,High,2774.24,4954.0
+EVT_0064,2022-04-08,MKT_MH_05,COM_12,Thompson Seedless,PRICE_CRASH,Abrupt modal price drop due to distress selling or market glut,High,4677.58,8352.82
+EVT_0179,2022-04-12,MKT_MH_14,COM_09,Yellow,ABNORMAL_SPREAD,Unusually wide min-max auction price spread across lots,High,2065.35,210.74
+EVT_0088,2022-05-09,MKT_MH_07,COM_09,Local,ABNORMAL_SPREAD,Unusually wide min-max auction price spread across lots,High,1885.41,264.35
+EVT_0149,2022-05-12,MKT_MH_12,COM_04,Local,ARRIVAL_SURGE,Unusually high daily arrivals flooding the mandi yard,High,9707.82,2554.69
+EVT_0030,2022-05-26,MKT_MH_03,COM_11,Grand Naine (G9),ARRIVAL_DROP,Severe drop in daily arrivals from transport or rainfall disruption,High,80.84,505.27
+EVT_0145,2022-05-30,MKT_MH_11,COM_08,Lokwan,ARRIVAL_SURGE,Unusually high daily arrivals flooding the mandi yard,Medium,6032.23,2154.37
+EVT_0164,2022-06-03,MKT_MH_13,COM_06,White,PRICE_CRASH,Abrupt modal price drop due to distress selling or market glut,Medium,4311.4,6340.29
+EVT_0133,2022-06-10,MKT_MH_11,COM_02,Hybrid,PRICE_SPIKE,Sharp upward modal price surge due to supply crunch / weather shock,Extreme,4112.54,2310.42
+EVT_0178,2022-06-27,MKT_MH_14,COM_07,Kabuli,ARRIVAL_SURGE,Unusually high daily arrivals flooding the mandi yard,Extreme,4429.39,885.88
+EVT_0107,2022-07-04,MKT_MH_09,COM_02,Hybrid,PRICE_CRASH,Abrupt modal price drop due to distress selling or market glut,Medium,1437.41,2113.84
+EVT_0040,2022-07-06,MKT_MH_04,COM_06,Red (Lal),ABNORMAL_SPREAD,Unusually wide min-max auction price spread across lots,Extreme,5899.9,733.77
+EVT_0102,2022-07-12,MKT_MH_08,COM_10,Ganesh,PRICE_CRASH,Abrupt modal price drop due to distress selling or market glut,Medium,5311.95,7811.69
+EVT_0171,2022-07-21,MKT_MH_13,COM_09,Yellow,ARRIVAL_SURGE,Unusually high daily arrivals flooding the mandi yard,High,6401.22,1684.53
+EVT_0004,2022-08-17,MKT_MH_01,COM_02,Hybrid,ARRIVAL_SURGE,Unusually high daily arrivals flooding the mandi yard,High,3390.59,892.26
+EVT_0020,2022-09-07,MKT_MH_02,COM_10,Ganesh,ABNORMAL_SPREAD,Unusually wide min-max auction price spread across lots,High,4544.47,1350.92
+EVT_0014,2022-09-23,MKT_MH_02,COM_01,Summer (Unhal),ARRIVAL_SURGE,Unusually high daily arrivals flooding the mandi yard,Extreme,16420.14,3284.03
+EVT_0166,2022-10-04,MKT_MH_13,COM_07,Kabuli,ARRIVAL_DROP,Severe drop in daily arrivals from transport or rainfall disruption,High,89.85,561.55
+EVT_0122,2022-10-06,MKT_MH_10,COM_04,Local,PRICE_CRASH,Abrupt modal price drop due to distress selling or market glut,Medium,3091.46,4546.26
+EVT_0087,2022-10-12,MKT_MH_07,COM_07,Kabuli,ARRIVAL_SURGE,Unusually high daily arrivals flooding the mandi yard,High,1018.44,268.01
+EVT_0095,2022-10-12,MKT_MH_08,COM_03,Jyoti,ARRIVAL_SURGE,Unusually high daily arrivals flooding the mandi yard,High,5253.2,1382.42
+EVT_0071,2022-11-10,MKT_MH_06,COM_05,H-4 / Medium Staple,PRICE_CRASH,Abrupt modal price drop due to distress selling or market glut,High,2990.89,5340.88
+EVT_0033,2022-11-29,MKT_MH_03,COM_11,Robusta,PRICE_CRASH,Abrupt modal price drop due to distress selling or market glut,High,827.2,1477.15
+EVT_0176,2022-12-19,MKT_MH_14,COM_05,Bunny / Long Staple,ARRIVAL_DROP,Severe drop in daily arrivals from transport or rainfall disruption,High,412.94,2580.89
+EVT_0076,2022-12-20,MKT_MH_06,COM_07,Desi / Local,PRICE_CRASH,Abrupt modal price drop due to distress selling or market glut,Extreme,2565.35,5700.78
+EVT_0162,2022-12-22,MKT_MH_13,COM_04,Local,ARRIVAL_SURGE,Unusually high daily arrivals flooding the mandi yard,Extreme,12652.07,2530.41
+EVT_0100,2023-01-11,MKT_MH_08,COM_09,Local,ARRIVAL_SURGE,Unusually high daily arrivals flooding the mandi yard,High,6954.99,1830.26
+EVT_0108,2023-01-12,MKT_MH_09,COM_02,Local (Desi),PRICE_SPIKE,Sharp upward modal price surge due to supply crunch / weather shock,Medium,1986.98,1439.84
+EVT_0066,2023-01-19,MKT_MH_06,COM_01,Pole,ARRIVAL_SURGE,Unusually high daily arrivals flooding the mandi yard,Medium,4310.32,1539.4
+EVT_0012,2023-01-28,MKT_MH_01,COM_09,Yellow,PRICE_SPIKE,Sharp upward modal price surge due to supply crunch / weather shock,High,3146.48,2029.99
+EVT_0186,2023-02-07,MKT_MH_15,COM_04,Yellow,PRICE_SPIKE,Sharp upward modal price surge due to supply crunch / weather shock,High,7126.54,4597.77
+EVT_0125,2023-02-09,MKT_MH_10,COM_05,Bunny / Long Staple,PRICE_SPIKE,Sharp upward modal price surge due to supply crunch / weather shock,Extreme,10996.33,6177.71
+EVT_0184,2023-02-28,MKT_MH_15,COM_03,Talegaon / Local,ARRIVAL_DROP,Severe drop in daily arrivals from transport or rainfall disruption,High,341.12,2131.99
+EVT_0081,2023-03-25,MKT_MH_06,COM_08,Lokwan,ARRIVAL_SURGE,Unusually high daily arrivals flooding the mandi yard,Medium,4620.13,1650.05
+EVT_0055,2023-03-29,MKT_MH_05,COM_02,Hybrid,ARRIVAL_DROP,Severe drop in daily arrivals from transport or rainfall disruption,Extreme,104.76,1309.54
+EVT_0163,2023-04-04,MKT_MH_13,COM_06,Red (Lal),ARRIVAL_SURGE,Unusually high daily arrivals flooding the mandi yard,High,10210.17,2686.89
+EVT_0109,2023-04-08,MKT_MH_09,COM_03,Jyoti,PRICE_SPIKE,Sharp upward modal price surge due to supply crunch / weather shock,High,2835.36,1829.26
+EVT_0063,2023-04-15,MKT_MH_05,COM_12,Thompson Seedless,ABNORMAL_SPREAD,Unusually wide min-max auction price spread across lots,High,8298.67,1672.1
+EVT_0106,2023-04-15,MKT_MH_09,COM_02,Hybrid,ABNORMAL_SPREAD,Unusually wide min-max auction price spread across lots,High,1636.13,472.87
+EVT_0139,2023-04-24,MKT_MH_11,COM_06,Red (Lal),PRICE_CRASH,Abrupt modal price drop due to distress selling or market glut,High,4750.39,8482.84
+EVT_0124,2023-04-27,MKT_MH_10,COM_05,H-4 / Medium Staple,PRICE_SPIKE,Sharp upward modal price surge due to supply crunch / weather shock,Medium,9848.45,7136.56
+EVT_0128,2023-05-11,MKT_MH_10,COM_08,Lokwan,PRICE_SPIKE,Sharp upward modal price surge due to supply crunch / weather shock,Medium,3367.65,2440.33
+EVT_0016,2023-06-05,MKT_MH_02,COM_02,Hybrid,PRICE_CRASH,Abrupt modal price drop due to distress selling or market glut,Medium,1373.31,2019.57
+EVT_0089,2023-06-05,MKT_MH_07,COM_10,Bhagwa,PRICE_CRASH,Abrupt modal price drop due to distress selling or market glut,High,5729.13,10230.58
+EVT_0058,2023-06-24,MKT_MH_05,COM_08,Lokwan,PRICE_CRASH,Abrupt modal price drop due to distress selling or market glut,High,1421.23,2537.9
+EVT_0061,2023-06-26,MKT_MH_05,COM_10,Bhagwa,ABNORMAL_SPREAD,Unusually wide min-max auction price spread across lots,Extreme,11023.83,3462.32
+EVT_0084,2023-08-16,MKT_MH_07,COM_02,Local (Desi),ARRIVAL_SURGE,Unusually high daily arrivals flooding the mandi yard,High,1671.35,439.83
+EVT_0130,2023-09-05,MKT_MH_10,COM_11,Robusta,ABNORMAL_SPREAD,Unusually wide min-max auction price spread across lots,High,1701.54,213.63
+EVT_0096,2023-09-12,MKT_MH_08,COM_07,Desi / Local,ABNORMAL_SPREAD,Unusually wide min-max auction price spread across lots,Medium,4932.27,520.19
+EVT_0090,2023-09-21,MKT_MH_07,COM_11,Robusta,ARRIVAL_SURGE,Unusually high daily arrivals flooding the mandi yard,Extreme,1714.5,342.9
+EVT_0141,2023-09-30,MKT_MH_11,COM_06,Red (Lal),PRICE_SPIKE,Sharp upward modal price surge due to supply crunch / weather shock,High,14237.24,9185.32
+EVT_0168,2023-10-05,MKT_MH_13,COM_08,Lokwan,PRICE_CRASH,Abrupt modal price drop due to distress selling or market glut,Extreme,868.33,1929.63
+EVT_0110,2023-10-18,MKT_MH_09,COM_04,Yellow,ARRIVAL_DROP,Severe drop in daily arrivals from transport or rainfall disruption,Medium,807.6,2884.29
+EVT_0048,2023-10-26,MKT_MH_04,COM_11,Grand Naine (G9),PRICE_CRASH,Abrupt modal price drop due to distress selling or market glut,Medium,1436.65,2112.72
+EVT_0070,2023-11-17,MKT_MH_06,COM_04,Yellow,ABNORMAL_SPREAD,Unusually wide min-max auction price spread across lots,High,4434.82,465.06
+EVT_0037,2023-11-27,MKT_MH_04,COM_04,Yellow,ARRIVAL_DROP,Severe drop in daily arrivals from transport or rainfall disruption,High,646.96,4043.49
+EVT_0173,2023-12-13,MKT_MH_14,COM_04,Local,PRICE_CRASH,Abrupt modal price drop due to distress selling or market glut,High,2498.21,4461.09
+EVT_0185,2023-12-22,MKT_MH_15,COM_04,Yellow,PRICE_SPIKE,Sharp upward modal price surge due to supply crunch / weather shock,High,8462.11,5459.43
+EVT_0045,2024-01-08,MKT_MH_04,COM_10,Ganesh,ARRIVAL_DROP,Severe drop in daily arrivals from transport or rainfall disruption,Extreme,40.67,508.37
+EVT_0188,2024-01-08,MKT_MH_15,COM_05,Bunny / Long Staple,ARRIVAL_DROP,Severe drop in daily arrivals from transport or rainfall disruption,Medium,1033.29,3690.31
+EVT_0150,2024-01-22,MKT_MH_12,COM_06,Red (Lal),ARRIVAL_DROP,Severe drop in daily arrivals from transport or rainfall disruption,High,553.28,3458.0
+EVT_0073,2024-01-23,MKT_MH_06,COM_05,Bunny / Long Staple,ARRIVAL_DROP,Severe drop in daily arrivals from transport or rainfall disruption,High,389.02,2431.36
+EVT_0025,2024-01-25,MKT_MH_03,COM_02,Hybrid,PRICE_SPIKE,Sharp upward modal price surge due to supply crunch / weather shock,Medium,1560.66,1130.92
+EVT_0129,2024-01-30,MKT_MH_10,COM_11,Grand Naine (G9),ABNORMAL_SPREAD,Unusually wide min-max auction price spread across lots,High,1948.78,502.99
+EVT_0194,2024-02-03,MKT_MH_15,COM_09,Local,PRICE_CRASH,Abrupt modal price drop due to distress selling or market glut,High,1091.73,1949.52
+EVT_0157,2024-02-06,MKT_MH_12,COM_09,Local,ABNORMAL_SPREAD,Unusually wide min-max auction price spread across lots,High,1714.28,173.63
+EVT_0134,2024-02-08,MKT_MH_11,COM_02,Local (Desi),PRICE_CRASH,Abrupt modal price drop due to distress selling or market glut,Medium,1030.26,1515.09
+EVT_0059,2024-02-10,MKT_MH_05,COM_09,Local,ARRIVAL_SURGE,Unusually high daily arrivals flooding the mandi yard,Medium,3473.45,1240.52
+EVT_0082,2024-02-15,MKT_MH_06,COM_10,Ganesh,ARRIVAL_DROP,Severe drop in daily arrivals from transport or rainfall disruption,High,35.81,223.8
+EVT_0080,2024-02-21,MKT_MH_06,COM_08,Lokwan,ABNORMAL_SPREAD,Unusually wide min-max auction price spread across lots,Extreme,2299.3,209.03
+EVT_0118,2024-02-21,MKT_MH_09,COM_11,Robusta,PRICE_SPIKE,Sharp upward modal price surge due to supply crunch / weather shock,Extreme,3272.52,1838.49
+EVT_0098,2024-02-26,MKT_MH_08,COM_09,Yellow,PRICE_CRASH,Abrupt modal price drop due to distress selling or market glut,High,1022.78,1826.39
+EVT_0065,2024-03-18,MKT_MH_05,COM_12,Sonaka,ABNORMAL_SPREAD,Unusually wide min-max auction price spread across lots,Medium,9130.75,3293.02
+EVT_0103,2024-03-21,MKT_MH_08,COM_12,Thompson Seedless,ABNORMAL_SPREAD,Unusually wide min-max auction price spread across lots,Medium,7585.74,1976.85
+EVT_0140,2024-04-06,MKT_MH_11,COM_06,Red (Lal),ABNORMAL_SPREAD,Unusually wide min-max auction price spread across lots,High,8986.41,937.65
+EVT_0161,2024-04-29,MKT_MH_13,COM_04,Yellow,ARRIVAL_SURGE,Unusually high daily arrivals flooding the mandi yard,Medium,5405.39,1930.5
+EVT_0148,2024-04-30,MKT_MH_12,COM_04,Yellow,ABNORMAL_SPREAD,Unusually wide min-max auction price spread across lots,High,4087.61,461.54
+EVT_0069,2024-05-06,MKT_MH_06,COM_02,Hybrid,ABNORMAL_SPREAD,Unusually wide min-max auction price spread across lots,High,1693.1,785.09
+EVT_0116,2024-05-06,MKT_MH_09,COM_11,Grand Naine (G9),PRICE_SPIKE,Sharp upward modal price surge due to supply crunch / weather shock,Medium,2078.12,1505.89
+EVT_0068,2024-05-10,MKT_MH_06,COM_02,Hybrid,ARRIVAL_SURGE,Unusually high daily arrivals flooding the mandi yard,Medium,3440.01,1228.57
+EVT_0115,2024-05-15,MKT_MH_09,COM_09,Yellow,ARRIVAL_SURGE,Unusually high daily arrivals flooding the mandi yard,High,1951.32,513.51
+EVT_0181,2024-05-25,MKT_MH_14,COM_09,Local,ARRIVAL_DROP,Severe drop in daily arrivals from transport or rainfall disruption,High,62.99,393.68
+EVT_0047,2024-06-10,MKT_MH_04,COM_11,Grand Naine (G9),ABNORMAL_SPREAD,Unusually wide min-max auction price spread across lots,High,1740.17,477.84
+EVT_0180,2024-06-14,MKT_MH_14,COM_09,Yellow,ARRIVAL_SURGE,Unusually high daily arrivals flooding the mandi yard,High,1956.04,514.75
+EVT_0015,2024-06-21,MKT_MH_02,COM_02,Hybrid,PRICE_CRASH,Abrupt modal price drop due to distress selling or market glut,Medium,1223.84,1799.76
+EVT_0143,2024-07-01,MKT_MH_11,COM_06,White,PRICE_CRASH,Abrupt modal price drop due to distress selling or market glut,Medium,5555.49,8169.83
+EVT_0075,2024-07-09,MKT_MH_06,COM_06,White,ARRIVAL_SURGE,Unusually high daily arrivals flooding the mandi yard,High,1092.9,287.61
+EVT_0083,2024-07-12,MKT_MH_07,COM_01,Summer (Unhal),ARRIVAL_DROP,Severe drop in daily arrivals from transport or rainfall disruption,High,280.72,1754.52
+EVT_0062,2024-07-22,MKT_MH_05,COM_11,Grand Naine (G9),PRICE_CRASH,Abrupt modal price drop due to distress selling or market glut,Medium,1207.1,1775.15
+EVT_0104,2024-08-06,MKT_MH_09,COM_01,Summer (Unhal),ABNORMAL_SPREAD,Unusually wide min-max auction price spread across lots,Extreme,2379.02,376.26
+EVT_0021,2024-08-31,MKT_MH_02,COM_10,Ganesh,ABNORMAL_SPREAD,Unusually wide min-max auction price spread across lots,Medium,7367.78,2362.64
+EVT_0026,2024-09-06,MKT_MH_03,COM_03,Talegaon / Local,ARRIVAL_SURGE,Unusually high daily arrivals flooding the mandi yard,High,2972.89,782.34
+EVT_0147,2024-09-09,MKT_MH_11,COM_10,Ganesh,ARRIVAL_DROP,Severe drop in daily arrivals from transport or rainfall disruption,High,97.84,611.49
+EVT_0007,2024-09-16,MKT_MH_01,COM_02,Local (Desi),PRICE_SPIKE,Sharp upward modal price surge due to supply crunch / weather shock,High,2352.0,1517.42
+EVT_0003,2024-10-14,MKT_MH_01,COM_02,Hybrid,ABNORMAL_SPREAD,Unusually wide min-max auction price spread across lots,Medium,2030.69,737.03
+EVT_0011,2024-10-18,MKT_MH_01,COM_07,Kabuli,PRICE_SPIKE,Sharp upward modal price surge due to supply crunch / weather shock,High,9712.2,6265.94
+EVT_0135,2024-10-29,MKT_MH_11,COM_04,Local,ARRIVAL_SURGE,Unusually high daily arrivals flooding the mandi yard,Extreme,5792.61,1158.52
+EVT_0138,2024-10-30,MKT_MH_11,COM_05,H-4 / Medium Staple,ABNORMAL_SPREAD,Unusually wide min-max auction price spread across lots,High,7576.66,454.46
+EVT_0028,2024-11-06,MKT_MH_03,COM_08,Lokwan,ARRIVAL_SURGE,Unusually high daily arrivals flooding the mandi yard,Medium,2147.24,766.87
+EVT_0024,2024-11-21,MKT_MH_03,COM_01,Pole,ARRIVAL_DROP,Severe drop in daily arrivals from transport or rainfall disruption,Extreme,58.53,731.65
+EVT_0136,2024-11-23,MKT_MH_11,COM_04,Local,ARRIVAL_SURGE,Unusually high daily arrivals flooding the mandi yard,High,3971.53,1045.14
+EVT_0167,2024-12-06,MKT_MH_13,COM_08,Lokwan,ARRIVAL_DROP,Severe drop in daily arrivals from transport or rainfall disruption,Medium,466.16,1664.85
+EVT_0137,2024-12-17,MKT_MH_11,COM_04,Local,ARRIVAL_DROP,Severe drop in daily arrivals from transport or rainfall disruption,High,240.13,1500.79
+EVT_0067,2024-12-23,MKT_MH_06,COM_01,Pole,PRICE_CRASH,Abrupt modal price drop due to distress selling or market glut,High,1598.96,2855.28
+EVT_0085,2025-01-10,MKT_MH_07,COM_06,Red (Lal),ARRIVAL_DROP,Severe drop in daily arrivals from transport or rainfall disruption,High,239.62,1497.6
+EVT_0053,2025-01-18,MKT_MH_04,COM_12,Sonaka,PRICE_SPIKE,Sharp upward modal price surge due to supply crunch / weather shock,Medium,15105.79,10946.23
+EVT_0002,2025-01-31,MKT_MH_01,COM_01,Pole,PRICE_CRASH,Abrupt modal price drop due to distress selling or market glut,Medium,1308.32,1924.01
+EVT_0041,2025-02-20,MKT_MH_04,COM_06,White,PRICE_CRASH,Abrupt modal price drop due to distress selling or market glut,Medium,6060.47,8912.46
+EVT_0119,2025-03-01,MKT_MH_10,COM_01,Red (Kharif),ARRIVAL_DROP,Severe drop in daily arrivals from transport or rainfall disruption,Medium,1743.81,6227.91
+EVT_0160,2025-03-01,MKT_MH_13,COM_04,Yellow,PRICE_CRASH,Abrupt modal price drop due to distress selling or market glut,Medium,3420.12,5029.58
+EVT_0022,2025-03-05,MKT_MH_02,COM_12,Thompson Seedless,ARRIVAL_SURGE,Unusually high daily arrivals flooding the mandi yard,High,6604.45,1738.01
+EVT_0131,2025-03-07,MKT_MH_10,COM_11,Robusta,ARRIVAL_SURGE,Unusually high daily arrivals flooding the mandi yard,Medium,11852.69,4233.11
+EVT_0195,2025-03-19,MKT_MH_15,COM_10,Bhagwa,ABNORMAL_SPREAD,Unusually wide min-max auction price spread across lots,Medium,8979.66,2369.45
+EVT_0113,2025-03-22,MKT_MH_09,COM_08,Sharbati / Sihor,ARRIVAL_DROP,Severe drop in daily arrivals from transport or rainfall disruption,High,414.63,2591.46
+EVT_0165,2025-04-03,MKT_MH_13,COM_06,White,PRICE_CRASH,Abrupt modal price drop due to distress selling or market glut,High,4987.36,8906.01
+EVT_0019,2025-04-04,MKT_MH_02,COM_04,Yellow,ARRIVAL_DROP,Severe drop in daily arrivals from transport or rainfall disruption,Extreme,115.75,1446.87
+EVT_0023,2025-04-10,MKT_MH_02,COM_12,Thompson Seedless,ARRIVAL_DROP,Severe drop in daily arrivals from transport or rainfall disruption,Extreme,130.06,1625.8
+EVT_0175,2025-04-25,MKT_MH_14,COM_05,Bunny / Long Staple,ABNORMAL_SPREAD,Unusually wide min-max auction price spread across lots,High,7935.46,802.59
+EVT_0086,2025-04-28,MKT_MH_07,COM_06,White,PRICE_SPIKE,Sharp upward modal price surge due to supply crunch / weather shock,High,13507.12,8714.27
+EVT_0193,2025-05-12,MKT_MH_15,COM_09,Local,ARRIVAL_DROP,Severe drop in daily arrivals from transport or rainfall disruption,Medium,181.79,649.26
+EVT_0093,2025-05-22,MKT_MH_07,COM_12,Thompson Seedless,ARRIVAL_SURGE,Unusually high daily arrivals flooding the mandi yard,Medium,2086.7,745.25
+EVT_0187,2025-05-28,MKT_MH_15,COM_04,Local,ARRIVAL_SURGE,Unusually high daily arrivals flooding the mandi yard,Medium,1259.05,449.66
+EVT_0018,2025-06-04,MKT_MH_02,COM_04,Yellow,ARRIVAL_DROP,Severe drop in daily arrivals from transport or rainfall disruption,High,159.94,999.6
+EVT_0079,2025-07-23,MKT_MH_06,COM_07,Kabuli,PRICE_CRASH,Abrupt modal price drop due to distress selling or market glut,Medium,4990.46,7338.91
+EVT_0126,2025-08-25,MKT_MH_10,COM_06,White,ARRIVAL_DROP,Severe drop in daily arrivals from transport or rainfall disruption,High,78.52,490.78
+EVT_0031,2025-09-22,MKT_MH_03,COM_11,Grand Naine (G9),PRICE_CRASH,Abrupt modal price drop due to distress selling or market glut,High,1157.47,2066.91
+EVT_0183,2025-09-27,MKT_MH_15,COM_03,Talegaon / Local,ARRIVAL_SURGE,Unusually high daily arrivals flooding the mandi yard,Extreme,5668.67,1133.73
+EVT_0001,2025-10-04,MKT_MH_01,COM_01,Red (Kharif),ARRIVAL_DROP,Severe drop in daily arrivals from transport or rainfall disruption,Medium,1513.21,5404.32
+EVT_0036,2025-10-07,MKT_MH_04,COM_03,Jyoti,ARRIVAL_DROP,Severe drop in daily arrivals from transport or rainfall disruption,Medium,508.87,1817.39
+EVT_0114,2025-10-16,MKT_MH_09,COM_08,Sharbati / Sihor,ABNORMAL_SPREAD,Unusually wide min-max auction price spread across lots,High,2893.08,299.89
+EVT_0032,2025-10-18,MKT_MH_03,COM_11,Grand Naine (G9),PRICE_SPIKE,Sharp upward modal price surge due to supply crunch / weather shock,Medium,2540.82,1841.18
+EVT_0192,2025-10-25,MKT_MH_15,COM_08,Sharbati / Sihor,PRICE_SPIKE,Sharp upward modal price surge due to supply crunch / weather shock,Medium,4721.45,3421.34
+EVT_0121,2025-11-08,MKT_MH_10,COM_02,Local (Desi),PRICE_CRASH,Abrupt modal price drop due to distress selling or market glut,High,1157.35,2066.7
+EVT_0078,2025-11-24,MKT_MH_06,COM_07,Desi / Local,ABNORMAL_SPREAD,Unusually wide min-max auction price spread across lots,High,6291.43,636.19
+EVT_0027,2025-11-25,MKT_MH_03,COM_03,Jyoti,ARRIVAL_SURGE,Unusually high daily arrivals flooding the mandi yard,High,8145.96,2143.67
+EVT_0038,2025-12-02,MKT_MH_04,COM_04,Local,PRICE_SPIKE,Sharp upward modal price surge due to supply crunch / weather shock,High,8125.69,5242.38
+EVT_0153,2025-12-09,MKT_MH_12,COM_08,Lokwan,ARRIVAL_SURGE,Unusually high daily arrivals flooding the mandi yard,Medium,5001.47,1786.24
+EVT_0009,2025-12-24,MKT_MH_01,COM_07,Desi / Local,PRICE_CRASH,Abrupt modal price drop due to distress selling or market glut,Medium,4788.08,7041.29
+EVT_0172,2025-12-29,MKT_MH_14,COM_02,Local (Desi),PRICE_SPIKE,Sharp upward modal price surge due to supply crunch / weather shock,Medium,2232.41,1617.69
