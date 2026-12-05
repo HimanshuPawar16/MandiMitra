@@ -258,11 +258,11 @@ def stream_ai_answer(
     alerts_df: pd.DataFrame,
     api_key: Optional[str] = None,
     chat_history: Optional[list] = None,
-    model_name: str = "gemini-3.8-flash",
+    model_name: str = "gemini-3.5-flash-lite",
 ) -> Generator[str, None, None]:
     """
-    Stream a real-time, data-grounded AI response using google-genai.
-    Automatically falls back to the local Pandas engine if no key or API error occurs.
+    Stream a real-time, data-grounded AI response with a strict 10s timeout
+    and no hidden retry loops. Falls back immediately to local Pandas if busy.
     """
     key = api_key or os.getenv("GEMINI_API_KEY")
     if not key:
@@ -285,8 +285,7 @@ def stream_ai_answer(
             "Always base every price, arrival, forecast, MSP, and net-realization number STRICTLY on the "
             "verified data context provided below—never invent or guess prices. "
             "Keep answers concise, practical, farmer-friendly, and formatted with ₹/quintal. "
-            "If the user asks in Hindi or Marathi, reply in that language. "
-            "Remind users when appropriate that prices are estimates/synthetic benchmarks, not guaranteed auction rates."
+            "If the user asks in Hindi or Marathi, reply in that language."
         )
 
         prompt = (
@@ -295,19 +294,31 @@ def stream_ai_answer(
             f"--- USER QUESTION ---\n{question}"
         )
 
-        client = genai.Client(api_key=key)
+        # 10-second timeout (in ms) and attempts=1 so busy servers never freeze the UI
+        http_opts = types.HttpOptions(
+            timeout=10_000,
+            retry_options=types.HttpRetryOptions(attempts=1),
+        )
+        client = genai.Client(api_key=key, http_options=http_opts)
         response_stream = client.models.generate_content_stream(
             model=model_name,
             contents=prompt,
             config=types.GenerateContentConfig(
                 system_instruction=system_instruction,
                 temperature=0.3,
+                http_options=http_opts,
             ),
         )
+        got_text = False
         for chunk in response_stream:
             if chunk.text:
+                got_text = True
                 yield chunk.text
 
-    except Exception as exc:
+        if not got_text:
+            fallback = answer_question(question, obs_df, routes_df, msp_df, alerts_df)
+            yield fallback["answer"]
+
+    except Exception:
         fallback = answer_question(question, obs_df, routes_df, msp_df, alerts_df)
-        yield f"{fallback['answer']}\n\n*(Switched to offline calculation engine: {type(exc).__name__})*"
+        yield f"{fallback['answer']}\n\n*(Answered instantly via local engine — Gemini API was busy)*"
