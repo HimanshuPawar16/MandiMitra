@@ -1,5 +1,5 @@
 """
-MandiMitra Dataset Validation Suite
+AgriMitra Dataset Validation Suite
 ===================================
 Runs structural, relational, domain, and statistical realism checks across
 all clean CSV tables and summarizes injected defects in the noisy dataset.
@@ -34,7 +34,7 @@ def run_validation(data_dir: str = "data") -> int:
     obs_noisy = pd.read_csv(os.path.join(noisy, "daily_market_observations_noisy.csv"))
 
     results = []
-    print("=== MANDIMITRA DATASET VALIDATION ===")
+    print("=== AGRIMITRA DATASET VALIDATION ===")
 
     # Primary key uniqueness
     pk_tables = [

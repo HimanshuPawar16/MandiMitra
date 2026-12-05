@@ -1,4 +1,4 @@
-# MandiMitra Dataset Dictionary
+# AgriMitra Dataset Dictionary
 
 All timestamps use ISO-8601 (`YYYY-MM-DD`). Currency is Indian Rupees (`INR / ₹`). Standard weight unit is **Quintal** (`1 Quintal = 100 kg`; `1 Metric Tonne = 10 Quintals`).
 
@@ -29,7 +29,7 @@ Central fact table. One row = `(observation_date, market_id, commodity_id, varie
 - `arrivals_quantity` (float), `arrivals_unit` (`Metric Tonne` or `Quintal`), `arrivals_quintals` (standardized float).
 - `min_price_rs_per_quintal`, `modal_price_rs_per_quintal`, `max_price_rs_per_quintal` (float; strictly `0 < min <= modal <= max`).
 - `traded_quantity` (float), `traded_quantity_unit` (`Quintal`): Auctioned volume (distinct from arrivals).
-- `data_source` (`SYNTHETIC_MANDIMITRA_SIM_V1`), `is_synthetic` (`True`), `data_quality_flag` (`VALID`).
+- `data_source` (`SYNTHETIC_AGRIMITRA_SIM_V1`), `is_synthetic` (`True`), `data_quality_flag` (`VALID`).
 
 ## 5. `data/noisy/daily_market_observations_noisy.csv` (275,242 rows)
 Noisy ETL test variant with controlled missing prices, missing arrivals, inconsistent unit labels, invalid price/arrival entries, dropped reporting days, and business-key duplicates (~4.81% defective rows).

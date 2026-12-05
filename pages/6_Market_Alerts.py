@@ -84,4 +84,4 @@ if mode == "Explore Analytics" and not filtered.empty:
         )
         st.json(bench["by_event_type"])
 
-render_download_buttons(filtered.head(500), "mandimitra_market_alerts")
+render_download_buttons(filtered.head(500), "agrimitra_market_alerts")

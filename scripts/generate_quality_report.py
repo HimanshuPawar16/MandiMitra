@@ -1,5 +1,5 @@
 """
-MandiMitra Data Quality Report Generator
+AgriMitra Data Quality Report Generator
 ========================================
 Produces `reports/data_quality_report.csv` summarizing table sizes, coverage,
 missing/duplicate/invalid counts, commodity-wise and market-wise distributions,

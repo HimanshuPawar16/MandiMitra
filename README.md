@@ -1,6 +1,6 @@
-# MandiMitra – AI-Driven Agricultural Market Intelligence & Decision Support System
+# AgriMitra – AI-Driven Agricultural Market Intelligence & Decision Support System
 
-MandiMitra converts Indian APMC mandi data into clear, actionable selling decisions for farmers, FPOs, and traders across Maharashtra (15 APMCs, 12 commodities, 2021–2025).
+AgriMitra converts Indian APMC mandi data into clear, actionable selling decisions for farmers, FPOs, and traders across Maharashtra (15 APMCs, 12 commodities, 2021–2025).
 
 ## Quick Start
 
@@ -22,6 +22,6 @@ Double-click `run.bat` (or run `run.bat` in Command Prompt). It automatically cr
 5. **Arrival Intelligence** – Daily arrivals and Low / Normal / High Supply Pressure.
 6. **Market Alerts** – 30-day lagged Rolling Z-score + IQR anomaly detection.
 7. **Recommendations** – Combined 3-level decision cards (*Finding -> Interpretation -> Action*).
-8. **Ask MandiMitra** – Plain-English Q&A backed directly by Pandas calculations.
+8. **Ask AgriMitra** – Plain-English Q&A backed directly by Pandas calculations.
 
 > **Data Notice:** Historical prices, arrivals, weather, routes, and anomaly events are synthetically generated (`is_synthetic = True`) to mirror AGMARKNET/e-NAM formats. Official CACP MSP values are included strictly as policy benchmarks, not guaranteed auction prices.

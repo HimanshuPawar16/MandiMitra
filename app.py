@@ -7,7 +7,7 @@ mode = setup_page("Home", icon="🌾")
 obs = get_cached_observations()
 kpis = get_market_overview_kpis(obs)
 
-st.title("🌾 MandiMitra – Agricultural Market Intelligence")
+st.title("🌾 AgriMitra – Agricultural Market Intelligence")
 st.subheader("Converting Indian APMC mandi data into clear, actionable selling decisions")
 
 c1, c2, c3, c4 = st.columns(4)
@@ -31,7 +31,7 @@ with col_left:
         5. **Arrival Intelligence** – Daily inflows and Low / Normal / High Supply Pressure.
         6. **Market Alerts** – Statistical anomaly alerts (price spikes, crashes, arrival surges).
         7. **Recommendations** – Combined 3-level decision cards (*Finding → Interpretation → Action*).
-        8. **Ask MandiMitra** – Ask plain-English questions backed by live data calculations.
+        8. **Ask AgriMitra** – Ask plain-English questions backed by live data calculations.
         """
     )
 

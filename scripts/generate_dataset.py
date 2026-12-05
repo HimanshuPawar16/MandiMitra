@@ -1,5 +1,5 @@
 """
-MandiMitra Synthetic Agricultural Market Dataset Generator
+AgriMitra Synthetic Agricultural Market Dataset Generator
 =========================================================
 Generates a statistically coherent, interconnected, multi-table synthetic
 agricultural market dataset modeled after Indian APMC mandi data (AGMARKNET / e-NAM)
@@ -836,7 +836,7 @@ def build_daily_observations_and_events(
             "max_price_rs_per_quintal": max_p,
             "traded_quantity": traded_qtl,
             "traded_quantity_unit": "Quintal",
-            "data_source": "SYNTHETIC_MANDIMITRA_SIM_V1",
+            "data_source": "SYNTHETIC_AGRIMITRA_SIM_V1",
             "is_synthetic": True,
             "data_quality_flag": "VALID",
         })
@@ -969,7 +969,7 @@ def run_generation(cfg: GeneratorConfig) -> None:
 
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description="Generate MandiMitra Synthetic Dataset")
+    parser = argparse.ArgumentParser(description="Generate AgriMitra Synthetic Dataset")
     parser.add_argument("--start-date", default="2021-01-01")
     parser.add_argument("--end-date", default="2025-12-31")
     parser.add_argument("--seed", type=int, default=42)

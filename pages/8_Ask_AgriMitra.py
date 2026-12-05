@@ -10,7 +10,7 @@ from src.utils.ui_helpers import (
 )
 from src.chatbot.assistant import EXAMPLE_QUESTIONS, answer_question, stream_ai_answer
 
-mode = setup_page("Ask MandiMitra", icon="💬")
+mode = setup_page("Ask AgriMitra", icon="💬")
 obs = get_cached_observations()
 routes = get_cached_routes()
 msp = get_cached_msp()
@@ -24,7 +24,7 @@ if not api_key:
     except Exception:
         api_key = None
 
-st.title("💬 Ask MandiMitra – Agricultural Data Assistant")
+st.title("💬 Ask AgriMitra – Agricultural Data Assistant")
 
 use_ai = st.toggle(
     "Use Gemini AI for custom questions (default buttons always answer instantly)",

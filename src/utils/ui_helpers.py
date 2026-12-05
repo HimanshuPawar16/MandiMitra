@@ -13,7 +13,7 @@ from src.data_loader import (
 from src.models.anomaly_detection import detect_anomalies
 
 
-@st.cache_data(show_spinner="Loading MandiMitra market data...")
+@st.cache_data(show_spinner="Loading AgriMitra market data...")
 def get_cached_observations() -> pd.DataFrame:
     return load_observations(enriched=True)
 
@@ -55,13 +55,13 @@ def get_cached_alerts() -> pd.DataFrame:
 
 def setup_page(title: str, icon: str = "🌾") -> str:
     """Configure page layout, agri theme header, and persistent Simple/Analytics viewing mode."""
-    st.set_page_config(page_title=f"{title} | MandiMitra", page_icon=icon, layout="wide")
+    st.set_page_config(page_title=f"{title} | AgriMitra", page_icon=icon, layout="wide")
 
     if "view_mode" not in st.session_state:
         st.session_state["view_mode"] = "Simple View"
 
     with st.sidebar:
-        st.markdown("## 🌾 MandiMitra")
+        st.markdown("## 🌾 AgriMitra")
         st.caption("Indian Agricultural Market Intelligence & Decision Support")
         st.divider()
         mode = st.radio(
@@ -103,7 +103,7 @@ def render_download_buttons(df: pd.DataFrame, filename_prefix: str) -> None:
     with c2:
         buffer = io.BytesIO()
         with pd.ExcelWriter(buffer, engine="openpyxl") as writer:
-            df.to_excel(writer, index=False, sheet_name="MandiMitra_Report")
+            df.to_excel(writer, index=False, sheet_name="AgriMitra_Report")
         st.download_button(
             label="Download Excel (.xlsx)",
             data=buffer.getvalue(),

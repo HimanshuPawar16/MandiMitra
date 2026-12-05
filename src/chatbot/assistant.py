@@ -38,7 +38,7 @@ def answer_question(
     msp_df: pd.DataFrame,
     alerts_df: pd.DataFrame,
 ) -> Dict[str, Any]:
-    """Answer natural-language agricultural market questions directly from MandiMitra data."""
+    """Answer natural-language agricultural market questions directly from AgriMitra data."""
     q = question.strip().lower()
     if not q:
         return {"answer": "Please enter a question about mandi prices, arrivals, forecasts, or best markets.", "calculation": ""}
@@ -228,7 +228,7 @@ def _build_live_data_context(
     msp_df: pd.DataFrame,
     alerts_df: pd.DataFrame,
 ) -> str:
-    """Compute verified local numbers from MandiMitra datasets to ground the LLM."""
+    """Compute verified local numbers from AgriMitra datasets to ground the LLM."""
     base = answer_question(question, obs_df, routes_df, msp_df, alerts_df)
     latest_date = obs_df["observation_date"].max().strftime("%Y-%m-%d")
 
@@ -245,7 +245,7 @@ def _build_live_data_context(
     return (
         f"Latest dataset date: {latest_date}\n"
         f"Maharashtra latest commodity modal price snapshot: {price_snapshot}\n"
-        f"Exact computed answer from MandiMitra Python engine:\n{base['answer']}\n"
+        f"Exact computed answer from AgriMitra Python engine:\n{base['answer']}\n"
         f"Calculation basis: {base['calculation']}"
     )
 
@@ -281,7 +281,7 @@ def stream_ai_answer(
             history_text = "\n".join([f"User: {h['question']}\nAssistant: {h['answer']}" for h in recent])
 
         system_instruction = (
-            "You are MandiMitra AI, an Indian agricultural market decision assistant for Maharashtra APMCs. "
+            "You are AgriMitra AI, an Indian agricultural market decision assistant for Maharashtra APMCs. "
             "Always base every price, arrival, forecast, MSP, and net-realization number STRICTLY on the "
             "verified data context provided below—never invent or guess prices. "
             "Keep answers concise, practical, farmer-friendly, and formatted with ₹/quintal. "
@@ -289,7 +289,7 @@ def stream_ai_answer(
         )
 
         prompt = (
-            f"--- VERIFIED MANDIMITRA LIVE DATA ---\n{context_block}\n\n"
+            f"--- VERIFIED AGRIMITRA LIVE DATA ---\n{context_block}\n\n"
             f"--- RECENT CONVERSATION ---\n{history_text}\n\n"
             f"--- USER QUESTION ---\n{question}"
         )
